@@ -1,0 +1,37 @@
+/* Simple responsive styles inspired by many auto parts sites */
+:root{
+  --accent:#0dbc51;
+  --dark:#111;
+  --muted:#666;
+  --header-height:70px;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; color:var(--dark); line-height:1.4}
+a{color:inherit; text-decoration:none}
+.header{height:var(--header-height); display:flex; align-items:center; justify-content:space-between; padding:0 18px; background:#fff; border-bottom:1px solid #eee; position:sticky; top:0; z-index:40}
+.header .logo{display:flex; align-items:center; gap:12px}
+.logo img{height:44px}
+.nav{display:flex; gap:18px; align-items:center}
+.hero{padding:36px 18px; background:linear-gradient(180deg,#f7f9fb, #fff); display:flex; gap:24px; align-items:center}
+.hero .hero-left{flex:1}
+.hero h1{margin:0 0 8px; font-size:28px}
+.hero p{margin:0 0 12px; color:var(--muted)}
+.search-bar{display:flex; gap:8px; max-width:540px}
+.search-bar input{flex:1; padding:10px 12px; border:1px solid #ddd; border-radius:6px}
+.search-bar button{padding:10px 14px; border-radius:6px; border:none; background:var(--accent); color:#fff}
+
+.container{padding:18px; max-width:1100px; margin:0 auto}
+.cards{display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:14px}
+.card{border:1px solid #eee; padding:12px; border-radius:8px; background:#fff}
+.card img{width:100%; height:150px; object-fit:cover; border-radius:6px}
+.card h3{margin:8px 0 4px; font-size:16px}
+.card p{margin:0; color:var(--muted); font-size:14px}
+.footer{background:#0b0b0b; color:#fff; padding:20px; margin-top:24px}
+.footer .cols{display:flex; gap:24px; flex-wrap:wrap}
+.footer a{color:#9adfbe}
+.contact-list{display:flex; flex-direction:column; gap:6px}
+.whatsapp-bubble{position:fixed; right:18px; bottom:18px; width:64px; height:64px; border-radius:50%; background:var(--accent); display:flex; align-items:center; justify-content:center; box-shadow:0 8px 20px rgba(13,188,81,0.24); cursor:pointer; z-index:60}
+.whatsapp-bubble img{width:34px; height:34px}
+@media(min-width:900px){
+  .hero h1{font-size:36px}
+}
